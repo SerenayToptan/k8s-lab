@@ -1,3 +1,4 @@
 .vagrant/
 *.log
+*.exe
 scripts/join-command.sh
